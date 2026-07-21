@@ -1,7 +1,7 @@
 ---
 title: "Carta do projeto AI Engineering Kit"
 description: "Define missão, limites do produto, partes interessadas, governança e critérios de sucesso do AI Engineering Kit."
-version: "0.2.2"
+version: "0.2.3"
 status: "approved"
 authors:
   - "Mantenedores do AEK"
@@ -9,7 +9,7 @@ reviewers:
   - "algadejesus"
 owner: "Mantenedores do AEK"
 created: "2026-07-20"
-updated: "2026-07-20"
+updated: "2026-07-21"
 category: "charter"
 profile: "full"
 language: "pt-BR"
@@ -117,7 +117,7 @@ flowchart TB
     R[Adoção no repositório] --> W
 ```
 
-A Carta define intenção estratégica e limites do produto. A Constituição em rascunho define autoridade comportamental universal dentro desses limites e exige ratificação humana antes da aprovação. Padrões públicos traduzem essa autoridade em contratos de engenharia. Contexto, workflows, prompts, templates e quality gates possuem responsabilidades distintas e referenciam contratos de autoridade superior em vez de duplicá-los.
+A Carta define intenção estratégica e limites do produto. A Constituição aprovada define autoridade comportamental universal dentro desses limites. Padrões públicos traduzem essa autoridade em contratos de engenharia. Contexto, workflows, prompts, templates e quality gates possuem responsabilidades distintas e referenciam contratos de autoridade superior em vez de duplicá-los.
 
 ### Limites pretendidos do repositório
 
@@ -125,7 +125,7 @@ A Carta define intenção estratégica e limites do produto. A Constituição em
 | --- | --- |
 | `.aek-core/constitution/` | Princípios universais, autoridade, proibições e limites de escalonamento. |
 | `.aek-core/context/` | Contratos de contexto, proveniência, atualidade e delimitação. |
-| `.aek-core/workflows/` | Processos repetíveis, transições, hand-offs e controles. |
+| `.aek-core/workflows/` | Processos repetíveis, transições, transferências e controles. |
 | `.aek-core/quality/` | Critérios de aceitação, verificações, gates e políticas de correção. |
 | `.aek-core/prompts/` | Instruções reutilizáveis para modelos e contratos de saída. |
 | `.aek-core/templates/` | Estruturas canônicas governadas pelos padrões do AEK. |
@@ -303,6 +303,7 @@ Mudanças materiais podem redefinir a identidade do projeto e, portanto, exigem 
 
 | Versão | Data | Autor | Resumo da mudança |
 | --- | --- | --- | --- |
+| 0.2.3 | 2026-07-21 | Mantenedores do AEK | Correção editorial do estado constitucional e da terminologia de workflows. |
 | 0.2.2 | 2026-07-20 | Mantenedores do AEK | Atualização editorial do estado da Constituição após sua ratificação. |
 | 0.2.1 | 2026-07-20 | Mantenedores do AEK | Correção editorial da versão e do idioma da Constituição referenciada. |
 | 0.2.0 | 2026-07-20 | Mantenedores do AEK | Migração canônica para português do Brasil e aprovação por `algadejesus`. |

@@ -1,7 +1,7 @@
 ---
 title: "Roadmap do AI Engineering Kit"
 description: "Define o caminho de evolução orientado a capacidades, as dependências, os marcos e os critérios de saída do AI Engineering Kit."
-version: "0.2.0"
+version: "0.2.11"
 status: "approved"
 authors:
   - "Mantenedores do AEK"
@@ -9,7 +9,7 @@ reviewers:
   - "algadejesus"
 owner: "Mantenedores do AEK"
 created: "2026-07-20"
-updated: "2026-07-20"
+updated: "2026-07-21"
 category: "roadmap"
 profile: "full"
 language: "pt-BR"
@@ -129,14 +129,14 @@ O estado abaixo descreve a maturidade dos artefatos, não o histórico Git.
 | Contrato documental | Aprovado | Padrão e template canônico `0.2.0`. | Nenhum para a Fase 0. |
 | Estratégia do projeto | Aprovada | Carta `0.2.2`. | Nenhum para a Fase 0. |
 | Constituição de agentes | Aprovada | Constituição `0.2.0` com 28 cláusulas. | Nenhum para a Fase 0. |
-| Arquitetura do núcleo | Rascunho | Mapa arquitetural `0.2.0` em `pt-BR`. | Revisão e aprovação humana. |
-| Guias dos domínios | Parcial | Guias de constituição e templates aprovados; demais READMEs ainda não migrados. | Conformidade e aprovação dos restantes. |
-| Entrada pública | Não iniciada | `README.md` da raiz está vazio. | Posicionamento e caminho inicial de adoção. |
-| Orientação de contribuição e IA | Não iniciada | `CLAUDE.md` está vazio. | Decisão sobre arquitetura de instruções. |
-| Licenciamento | Não decidido | `LICENSE` está vazio. | Seleção e confirmação humanas. |
+| Arquitetura do núcleo | Aprovada | Mapa arquitetural `0.2.4` em `pt-BR`. | Nenhum para a Fase 0. |
+| Guias dos domínios | Aprovados | READMEs dos seis domínios seguem o padrão documental. | Nenhum para a Fase 0. |
+| Entrada pública | Aprovada | `README.md` versão `0.1.8` apresenta posicionamento, maturidade e navegação. | Nenhum para a Fase 0. |
+| Orientação de contribuição e IA | Parcial | Instruções e guia aprovados; política de segurança `0.1.0` em rascunho com canal ainda inativo. | Publicação no GitHub, ativação e aprovação da política de segurança; política de conduta e disciplina de decisões. |
+| Licenciamento | Aprovado | Licença MIT atribuída a Alexandre de Jesus em `LICENSE`. | Nenhum para a Fase 0. |
 | Workflow de referência | Não iniciado | Não existe exemplo completo. | Contratos dos artefatos do núcleo. |
 | Qualidade automatizada | Não iniciada | Não existem validadores ou verificações no GitHub. | Regras estáveis e exemplos representativos. |
-| Linha de base de lançamento | Não iniciada | Não existem commits ou lançamentos. | Governança, validação, adoção e licença. |
+| Linha de base de lançamento | Parcial | O histórico Git possui commit inicial; ainda não existem lançamentos. | Governança, validação e adoção. |
 
 A fase ativa é a **Fase 0 — Linha de base de governança**.
 
@@ -198,16 +198,16 @@ Estabelecer os contratos mínimos aprovados de produto, autoridade, documentaç�
 
 #### 0.3 Governança do repositório
 
-- [ ] Selecionar licença de código aberto por decisão humana explícita.
-- [ ] Estabelecer o `README.md` público após a aprovação do posicionamento.
-- [ ] Definir instruções neutras em relação a modelos e o papel de arquivos específicos como `CLAUDE.md`.
+- [x] Selecionar licença de código aberto por decisão humana explícita.
+- [x] Estabelecer o `README.md` público após a aprovação do posicionamento.
+- [x] Definir instruções neutras em relação a modelos e o papel de arquivos específicos como `CLAUDE.md`.
 - [ ] Definir práticas iniciais de contribuição, conduta, relato de segurança e registro de decisões.
-- [ ] Estabelecer o histórico Git inicial após revisão de segredos e artefatos não intencionais.
+- [x] Estabelecer o histórico Git inicial após revisão de segredos e artefatos não intencionais.
 
 #### 0.4 Alinhamento documental
 
-- [ ] Aprovar a arquitetura do núcleo.
-- [ ] Adequar os guias dos domínios ao padrão documental aprovado.
+- [x] Aprovar a arquitetura do núcleo.
+- [x] Adequar os guias dos domínios ao padrão documental aprovado.
 - [x] Definir inventário e responsabilidade dos artefatos sem criar documentos especulativos vazios.
 - [ ] Verificar terminologia e links de autoridade em toda a linha de base.
 
@@ -216,9 +216,9 @@ Estabelecer os contratos mínimos aprovados de produto, autoridade, documentaç�
 - [x] Padrão documental e template canônico aprovados.
 - [x] Carta do Projeto aprovada.
 - [x] Constituição ratificada após a Carta.
-- [ ] Licença selecionada e texto válido presente.
-- [ ] README público descreve corretamente maturidade e entrada.
-- [ ] Arquitetura de contribuição e instruções documentada.
+- [x] Licença selecionada e texto válido presente.
+- [x] README público descreve corretamente maturidade e entrada.
+- [x] Arquitetura de contribuição e instruções documentada.
 - [ ] Documentos da linha de base seguem o padrão ou possuem exceções rastreadas.
 - [ ] Não há segredo conhecido, link obrigatório quebrado ou declaração de autoridade contraditória.
 
@@ -435,5 +435,16 @@ Com evidências de adoção, o Roadmap pode ganhar metas mensuráveis, previsõe
 
 | Versão | Data | Autor | Resumo da mudança |
 | --- | --- | --- | --- |
+| 0.2.11 | 2026-07-21 | Mantenedores do AEK | Registro da auditoria de publicação e consolidação da linha de base Git. |
+| 0.2.10 | 2026-07-21 | Mantenedores do AEK | Registro da política de segurança em rascunho e de seus gates operacionais. |
+| 0.2.9 | 2026-07-21 | Mantenedores do AEK | Registro da decisão sobre canal e responsabilidade inicial de segurança. |
+| 0.2.8 | 2026-07-21 | Mantenedores do AEK | Registro da aprovação do guia de contribuição. |
+| 0.2.7 | 2026-07-21 | Mantenedores do AEK | Registro do guia de contribuição em rascunho. |
+| 0.2.6 | 2026-07-21 | Mantenedores do AEK | Registro da aprovação da arquitetura de governança da contribuição. |
+| 0.2.5 | 2026-07-21 | Mantenedores do AEK | Registro do rascunho da arquitetura de governança da contribuição. |
+| 0.2.4 | 2026-07-21 | Mantenedores do AEK | Registro da validação e aprovação do adaptador `CLAUDE.md`. |
+| 0.2.3 | 2026-07-21 | Mantenedores do AEK | Registro de `AGENTS.md` como fonte neutra e `CLAUDE.md` como adaptador pendente de teste. |
+| 0.2.2 | 2026-07-21 | Mantenedores do AEK | Reconciliação do estado da arquitetura, dos guias, do README público e do histórico Git. |
+| 0.2.1 | 2026-07-21 | Mantenedores do AEK | Registro da seleção da licença MIT e atualização do estado da Fase 0. |
 | 0.2.0 | 2026-07-20 | Mantenedores do AEK | Migração para português do Brasil, atualização da Fase 0 e aprovação por `algadejesus`. |
 | 0.1.0 | 2026-07-20 | AEK maintainers | Roadmap inicial em inglês; não aprovado. |

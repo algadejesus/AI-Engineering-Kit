@@ -1,7 +1,7 @@
 ---
 title: "Arquitetura do núcleo do AEK"
 description: "Define a arquitetura de informação, os limites de domínio, o mapa de artefatos pretendido e a sequência de implementação do núcleo do AEK."
-version: "0.2.0"
+version: "0.2.11"
 status: "approved"
 authors:
   - "Mantenedores do AEK"
@@ -9,7 +9,7 @@ reviewers:
   - "algadejesus"
 owner: "Mantenedores do AEK"
 created: "2026-07-20"
-updated: "2026-07-20"
+updated: "2026-07-21"
 category: "architecture"
 profile: "full"
 language: "pt-BR"
@@ -143,9 +143,11 @@ Templates fornecem forma, não autoridade. Prompts são invocados por workflows,
 | `README.md` | Entrada pública, declaração de maturidade, navegação e caminho de adoção. |
 | `PROJECT_CHARTER.md` | Missão, escopo do produto, governança e contrato de sucesso. |
 | `ROADMAP.md` | Sequenciamento de capacidades, dependências e critérios de saída das fases. |
-| `LICENSE` | Permissões e obrigações jurídicas selecionadas por pessoa autorizada. |
-| `CLAUDE.md` | Adaptador de entrada específico do Claude; deve referenciar autoridade neutra em relação a modelos, sem duplicá-la. |
-| Futuro `AGENTS.md` ou equivalente | Acordo neutro de trabalho no repositório, se adotado por decisão explícita. |
+| `LICENSE` | Licença MIT aprovada, com permissões, condições e limitação de responsabilidade. |
+| `AGENTS.md` | Acordo operacional canônico e neutro em relação a modelos. |
+| `CLAUDE.md` | Adaptador aprovado do Claude Code que importa `AGENTS.md`. |
+| `CONTRIBUTING.md` | Porta de entrada operacional aprovada para contribuições públicas. |
+| `SECURITY.md` | Política de segurança em rascunho, bloqueada até ativação e teste do canal privado no GitHub. |
 
 Arquivos de instrução na raiz são interfaces para ferramentas e modelos. Eles não são o local de políticas canônicas de engenharia.
 
@@ -189,11 +191,14 @@ O catálogo abaixo representa a arquitetura inicial pretendida. As anotações d
 
 ```text
 AI-Engineering-Kit/
-├── README.md                              # entrada pública planejada
+├── README.md                              # entrada pública aprovada
 ├── PROJECT_CHARTER.md                     # aprovado
 ├── ROADMAP.md                             # rascunho
-├── LICENSE                                # aguarda decisão humana
-├── CLAUDE.md                              # aguarda arquitetura de adaptadores
+├── LICENSE                                # licença MIT aprovada
+├── AGENTS.md                              # instruções canônicas aprovadas
+├── CLAUDE.md                              # adaptador aprovado
+├── CONTRIBUTING.md                        # guia aprovado
+├── SECURITY.md                            # política em rascunho
 ├── .aek-core/
 │   ├── README.md                          # este mapa arquitetural
 │   ├── constitution/
@@ -248,6 +253,7 @@ AI-Engineering-Kit/
 │   │   ├── ux-standard.md
 │   │   └── quality-standard.md
 │   ├── architecture/
+│   │   └── contribution-governance.md     # aprovado
 │   ├── decisions/
 │   ├── guides/
 │   └── reference/
@@ -384,9 +390,9 @@ As ondas refinam as fases do Roadmap em incrementos da arquitetura do repositór
 2. Revisar e ratificar a Constituição após a Carta. **Concluído.**
 3. Revisar e aprovar esta arquitetura do núcleo.
 4. Alinhar os READMEs de domínio com o padrão documental e esta arquitetura aprovados.
-5. Selecionar a licença por decisão humana explícita.
-6. Criar o README público com base no posicionamento aprovado do produto.
-7. Decidir a arquitetura de instruções do repositório antes de preencher `CLAUDE.md`.
+5. Selecionar a licença por decisão humana explícita. **Concluído.**
+6. Criar o README público com base no posicionamento aprovado do produto. **Concluído.**
+7. Decidir a arquitetura de instruções do repositório antes de preencher `CLAUDE.md`. **Concluído.**
 
 ### Onda B — Definir contratos do núcleo
 
@@ -443,7 +449,7 @@ Um prompt de revisão solicita achados em um esquema definido de severidade. O w
 
 - [Carta do projeto AI Engineering Kit](../PROJECT_CHARTER.md), versão 0.2.2, aprovada.
 - [Constituição do AEK](constitution/constitution.md), versão 0.2.0, aprovada.
-- [Roadmap do AI Engineering Kit](../ROADMAP.md), versão 0.2.0, aprovado.
+- [Roadmap do AI Engineering Kit](../ROADMAP.md), versão 0.2.11, aprovado.
 - [Padrão de documentação do AEK](../docs/standards/documentation-standard.md), versão 0.2.0, aprovado.
 - [Guia do domínio de templates](templates/README.md), versão 0.2.0, aprovado.
 
@@ -495,5 +501,16 @@ Mudanças materiais na autoridade das camadas, responsabilidade dos domínios ou
 
 | Versão | Data | Autor | Resumo da mudança |
 | --- | --- | --- | --- |
+| 0.2.11 | 2026-07-21 | Mantenedores do AEK | Sincronização com a auditoria de publicação e a linha de base Git. |
+| 0.2.10 | 2026-07-21 | Mantenedores do AEK | Inclusão da política de segurança em rascunho no catálogo. |
+| 0.2.9 | 2026-07-21 | Mantenedores do AEK | Sincronização com a decisão inicial de segurança registrada no Roadmap. |
+| 0.2.8 | 2026-07-21 | Mantenedores do AEK | Registro da aprovação do guia de contribuição. |
+| 0.2.7 | 2026-07-21 | Mantenedores do AEK | Inclusão do guia de contribuição em rascunho no catálogo. |
+| 0.2.6 | 2026-07-21 | Mantenedores do AEK | Registro da aprovação da arquitetura de governança da contribuição. |
+| 0.2.5 | 2026-07-21 | Mantenedores do AEK | Inclusão da arquitetura de governança da contribuição em rascunho no catálogo. |
+| 0.2.4 | 2026-07-21 | Mantenedores do AEK | Registro da validação e aprovação do adaptador `CLAUDE.md`. |
+| 0.2.3 | 2026-07-21 | Mantenedores do AEK | Registro da fonte canônica `AGENTS.md` e do adaptador `CLAUDE.md`. |
+| 0.2.2 | 2026-07-21 | Mantenedores do AEK | Reconciliação com o Roadmap e o README público aprovados. |
+| 0.2.1 | 2026-07-21 | Mantenedores do AEK | Atualização editorial após a seleção da licença MIT. |
 | 0.2.0 | 2026-07-20 | Mantenedores do AEK | Migração para português do Brasil, reconciliação de dependências e aprovação por `algadejesus`. |
 | 0.1.0 | 2026-07-20 | AEK maintainers | Arquitetura inicial de informação do núcleo em inglês; não aprovada. |

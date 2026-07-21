@@ -1,0 +1,34 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.*
+secrets.*
+
+# Editores e sistemas operacionais
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Caches, logs e saídas temporárias
+.cache/
+tmp/
+temp/
+*.log
+*.tmp
+*.bak
+
+# Dependências e saídas de build comuns
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+*.py[cod]
